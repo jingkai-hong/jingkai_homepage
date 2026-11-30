@@ -2,7 +2,7 @@
 
 **About me**
 - 🌱 I’m currently in China🇨🇳
-- 🧠 Interest in Consumer Behaviour, Cognitive Bias, Information Processing, and Eye Tracking.
+- 🧠 Interest in Consumer Behaviour, Cognitive Bias, Information Processing, and Eye Tracking
 - 📫 How to reach me: jingkai.hong[at]outlook.com
 
  <br />
